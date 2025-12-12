@@ -1,0 +1,14 @@
+# Environment Variables (Polulated with Secrets)
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Data (Don't commit large data or local outputs by default)
+papers/
+output/
+
+# Streamlit
+.streamlit/
